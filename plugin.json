@@ -9,14 +9,13 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "https://github.com/hardyfinn/VinylCountdown",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "VinylCountdown",
       "name": "Vinyl Countdown",
-      "description": "Eight vinyl stages in record order: lathe (hot cut, elliptic, HF limit, groove echo), RIAA cut/play curves, pressing generation and wear, inner-groove tracing, stylus/cartridge, off-centre wow, valve phono preamp (step-up, hum) and a drifting second deck. Bypass, 35 presets. Live audio, max 6 ms latency (plus up to 100 ms on deck B)",
+      "description": "[Colour FX] Eight vinyl stages in record order: lathe (hot cut, elliptic, HF limit, groove echo), RIAA cut/play curves, pressing generation and wear, inner-groove tracing, stylus/cartridge, off-centre wow, valve phono preamp (step-up, hum) and a drifting second deck. Bypass, 35 presets. Live audio, max 6 ms latency (plus up to 100 ms on deck B)",
       "tags": [
         "Effect",
         "Distortion",
@@ -26,17 +25,17 @@
     {
       "slug": "Scratch",
       "name": "Scratch",
-      "description": "Human scratch sequencer: 12 gestures on 8 steps or a trigger, HUMAN timing drift and SLOPPY hands, scratching live audio (rolling or grabbed) or a WAV; live audio passes through between gestures",
+      "description": "[Sampler + Controller] Human scratch sequencer: 12 gestures on 8 steps or a trigger, HUMAN timing drift and SLOPPY hands, scratching live audio (rolling or grabbed) or a WAV; live audio passes through between gestures",
       "tags": [
         "Effect",
-        "Sequencer",
-        "Sampler"
+        "Sampler",
+        "Sequencer"
       ]
     },
     {
       "slug": "Studio",
       "name": "Studio",
-      "description": "The record before the lathe: console (drive, transformer iron, crosstalk), master tape (saturation, head bump, 7.5/15/30 ips, flutter, azimuth), Dolby A around the tape with level error and the classic never-decoded / double-decoded mistakes, and vari-mu glue. Two assignable CVs, bypass, presets",
+      "description": "[Colour FX] The record before the lathe: console (drive, transformer iron, crosstalk), master tape (saturation, head bump, 7.5/15/30 ips, flutter, azimuth), Dolby A around the tape with level error and the classic never-decoded / double-decoded mistakes, and vari-mu glue. Two assignable CVs, bypass, presets",
       "tags": [
         "Effect",
         "Distortion",
@@ -46,7 +45,7 @@
     {
       "slug": "ListeningRoom",
       "name": "Listening Room",
-      "description": "The record after the preamp: power amp (valve, solid state, cheap crossover distortion, loudness), eight speakers from phone to club stack, a room with bass modes and a next-door wall, and the listener's ears (distance, head angle, the morning after). Two assignable CVs, bypass, presets",
+      "description": "[Colour FX + Space FX] The record after the preamp: power amp (valve, solid state, cheap crossover distortion, loudness), eight speakers from phone to club stack, a room with bass modes and a next-door wall, and the listener's ears (distance, head angle, the morning after). Two assignable CVs, bypass, presets",
       "tags": [
         "Effect",
         "Reverb",
@@ -56,7 +55,7 @@
     {
       "slug": "OnAir",
       "name": "On Air",
-      "description": "A record played on FM radio, simulated end to end: broadcast processing by era, pre-emphasis and clipper, stereo multiplex with pilot, FM at about 768 kHz, multipath and motion (picket fencing), noise, a next station input 100/200 kHz away, and a receiver (tuning, IF filter, discriminator, pilot PLL, stereo blend, high cut). Two assignable CVs, bypass, presets",
+      "description": "[Colour FX] A record played on FM radio, simulated end to end: broadcast processing by era, pre-emphasis and clipper, stereo multiplex with pilot, FM at about 768 kHz, multipath and motion (picket fencing), noise, a next station input 100/200 kHz away, and a receiver (tuning, IF filter, discriminator, pilot PLL, stereo blend, high cut). Two assignable CVs, bypass, presets",
       "tags": [
         "Effect",
         "Distortion",
